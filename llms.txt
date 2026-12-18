@@ -1,0 +1,34 @@
+# VM LAB
+
+> VM LAB develops practical iPhone apps, digital business tools, educational guides, and websites for everyday work and business needs.
+
+GIG Income is designed for workers using multiple gig platforms, particularly delivery drivers. It combines manual income and expense records, net-income statistics, mileage and work-time tracking, annual PDF/CSV mileage reports, and Amazon Flex hour planning. Mileage tracking starts under user control rather than automatic trip detection. Paid plans and availability are described on the official product page. The app supports recordkeeping, not tax advice.
+
+Exact Seconds is an iPhone clock that displays seconds in the app and supported Home Screen, Lock Screen and CarPlay widgets, with customizable appearance and time formats. See the product page for current capabilities and privacy details.
+
+VM LAB also provides business websites, landing pages, redesign, e-commerce setup, forms and basic automation. Business inquiries use the official contact page.
+
+## Apps
+- [GIG Income](https://vm-lab.us/gig-income/): Features, screenshots, plans and current availability.
+- [Mileage tracking](https://vm-lab.us/gig-income/mileage/): User-controlled GPS trips, manual entries, earnings links and annual mileage exports.
+- [Amazon Flex hours](https://vm-lab.us/gig-income/amazon-flex-hours/): Block records, rolling hours and forecasts.
+- [Exact Seconds](https://vm-lab.us/apps/seconds/): Clock features, widgets and support.
+- [All apps](https://vm-lab.us/apps/): Published app directory.
+
+## Guides
+- [Knowledge Center](https://vm-lab.us/knowledge/): Practical educational resources.
+- [Gig Economy](https://vm-lab.us/knowledge/gig-economy/): Multi-platform work, earnings, expenses and mileage.
+- [Precision Time](https://vm-lab.us/knowledge/precision-time/): Exact timing and iPhone clock guides.
+- [DoorDash mileage](https://vm-lab.us/knowledge/gig-economy/track-doordash-mileage/): Work-trip recordkeeping.
+- [Amazon Flex mileage](https://vm-lab.us/knowledge/gig-economy/track-amazon-flex-mileage/): Block-based trip records.
+
+## Business and support
+- [VM LAB](https://vm-lab.us/): Official home page.
+- [Web Work](https://vm-lab.us/web-work/): Website and business web services.
+- [Contact](https://vm-lab.us/contact/): Business or partnership inquiry.
+- [Support](https://vm-lab.us/support/): App support.
+- [Privacy](https://vm-lab.us/privacy/): Published privacy disclosures.
+
+## Optional
+- [GIG Income on the App Store](https://apps.apple.com/us/app/gig-income-mileage-tracker/id6770739845): Apple listing.
+- [Exact Seconds on the App Store](https://apps.apple.com/us/app/exact-seconds/id6782631455): Apple listing.

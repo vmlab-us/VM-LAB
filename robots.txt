@@ -1,6 +1,54 @@
+# Public search and AI discovery; current training policy retained.
 User-agent: *
+Disallow: /case-studies/
 Allow: /
 
+User-agent: OAI-SearchBot
 Disallow: /case-studies/
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /case-studies/
+Allow: /
+
+User-agent: Claude-SearchBot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: Claude-User
+Disallow: /case-studies/
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: Perplexity-User
+Disallow: /case-studies/
+Allow: /
+
+User-agent: Googlebot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: bingbot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: Applebot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: GPTBot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /case-studies/
+Allow: /
+
+User-agent: Google-Extended
+Disallow: /case-studies/
+Allow: /
 
 Sitemap: https://vm-lab.us/sitemap.xml
